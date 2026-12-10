@@ -41,12 +41,12 @@
 |---|---|---|---|
 | 1.1.3 | `fnmusic-pro-1.1.3.fpk` | 887,126 字节 | `bbe62ebe4afa2190ea286d44d239b045` |
 
-## 加入频道
+## 加入群聊
 
-扫码加入腾讯频道，获取更新通知和交流支持：
+扫码加入 QQ 群，获取更新通知和交流支持：
 
-![Fnmusic-Pro 腾讯频道二维码](qq-channel-qr.jpg)
+![Fnmusic-Pro QQ 群二维码](qq-group-qr.jpg)
 
-频道号：`pd76924518`
+群号：`1071152872`
 
 作者：Traceci · https://github.com/Traceci
