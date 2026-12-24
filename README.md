@@ -2,7 +2,7 @@
 
 装在飞牛 NAS 上，为官方「飞牛音乐」补齐在线能力。官方 App 的用法不变，增强在后台接管请求。
 
-当前版本：**2.0.2**
+当前版本：**2.0.3**
 
 <p align="center">
 <img src="panel-1-overview.png" width="280" alt="概览"><img src="panel-2-log.png" width="280" alt="日志"><img src="panel-3-sources.png" width="280" alt="音源"><br>
