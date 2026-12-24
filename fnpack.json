@@ -47,6 +47,17 @@
               "size": 2267113
             }
           }
+        },
+        "2.0.3": {
+          "changelog": "1、修复手机端首次播放不显示进度的问题。 2、新增 lx-hub 音源导入功能：支持自动拉取与主动推送，导入后即刻生效。 3、自建歌单支持添加在线曲目，曲目数同步更新。 4、修复部分音源清单读取不全的问题，导入与检测更稳定。 5、修复部分情况下退出卡住的问题，重启更顺畅。",
+          "updated_at": "2026-12-24T03:38:43+00:00",
+          "packages": {
+            "all": {
+              "download_url": "https://github.com/Traceci/fnmusic-pro/releases/download/v2.0.3/fnmusic-pro-2.0.3.fpk",
+              "sha256": "570f8e36adcca5c34f58ab8b0a70019b6468a29b23ce4092cd2b468457961756",
+              "size": 2469603
+            }
+          }
         }
       }
     }
