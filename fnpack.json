@@ -53,7 +53,7 @@
           "updated_at": "2026-12-24T03:38:43+00:00",
           "packages": {
             "all": {
-              "download_url": "https://github.com/Traceci/fnmusic-pro/releases/download/v2.0.3/fnmusic-pro-2.0.3.fpk",
+              "download_url": "./fnmusic-pro-2.0.3.fpk",
               "sha256": "570f8e36adcca5c34f58ab8b0a70019b6468a29b23ce4092cd2b468457961756",
               "size": 2469603
             }
